@@ -5,5 +5,15 @@
     "source.fixAll.biome": "explicit",
     "source.organizeImports.biome": "explicit"
   },
-  "cSpell.words": ["cmdk", "neurolint", "shiki", "turbopack"]
+  "cSpell.words": [
+    "biomejs",
+    "cmdk",
+    "embla",
+    "logomark",
+    "lucide",
+    "neurolint",
+    "shadcn",
+    "shiki",
+    "turbopack"
+  ]
 }

@@ -34,7 +34,7 @@
     "noImplicitThis": true,
     "useUnknownInCatchVariables": true,
     "alwaysStrict": true,
-    "noImplicitUseOfImplicitAnyArrayMethods": true,
+    // "noImplicitUseOfImplicitAnyArrayMethods": true,
     "noPropertyAccessFromIndexSignature": true
   },
   "include": [
