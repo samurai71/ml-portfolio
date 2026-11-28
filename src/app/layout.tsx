@@ -1,5 +1,5 @@
 import type { Metadata } from 'next'
-import { Bitter, Geist_Mono, Raleway } from 'next/font/google'
+import { Bitter, Raleway, Roboto_Mono } from 'next/font/google'
 import './globals.css'
 import { ThemeProvider } from '@/components/theme-provider'
 import { cn } from '@/lib/utils'
@@ -14,9 +14,9 @@ const bitter = Bitter({
   variable: '--font-bitter',
 })
 
-const geistMono = Geist_Mono({
-  variable: '--font-geist-mono',
+const robotoMono = Roboto_Mono({
   subsets: ['latin'],
+  variable: '--font-roboto-mono',
 })
 
 export const metadata: Metadata = {
@@ -32,9 +32,9 @@ export default function RootLayout({ children }: LayoutProps<'/'>) {
       className={cn(
         'h-full',
         'antialiased',
-        geistMono.variable,
-        raleway.variable,
         bitter.variable,
+        raleway.variable,
+        robotoMono.variable,
         'font-sans',
       )}
     >

@@ -9,7 +9,7 @@
   --color-foreground: var(--foreground);
   --font-sans: var(--font-raleway);
   --font-serif: var(--font-bitter);
-  --font-mono: var(--font-geist-mono);
+  --font-mono: var(--font-roboto-mono);
   --font-heading: var(--font-bitter);
   --color-sidebar-ring: var(--sidebar-ring);
   --color-sidebar-border: var(--sidebar-border);
