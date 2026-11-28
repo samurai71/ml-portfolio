@@ -1,0 +1,61 @@
+{
+  "timestamp": 1795868822108,
+  "file": "C:\\Users\\Mark Landeryou\\dev-projects\\personal\\ml-portfolio\\src\\lib\\highlighter.tsx",
+  "layers": [
+    {
+      "id": 1,
+      "name": "Configuration",
+      "success": true,
+      "changes": 0,
+      "warnings": [
+        "Single-file mode: Configuration suggestions only, no files modified"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Component Fixes",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    },
+    {
+      "id": 4,
+      "name": "Hydration Fixes",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    },
+    {
+      "id": 5,
+      "name": "Next.js Fixes",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    },
+    {
+      "id": 7,
+      "name": "Adaptive Pattern Learning",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    },
+    {
+      "id": 8,
+      "name": "Security Forensics",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    }
+  ],
+  "backups": [
+    ".neurolint-backups\\src\\lib\\highlighter.tsx.1795868822109.152ca9fb",
+    ".neurolint-backups\\src\\lib\\highlighter.tsx.1795868822119.152ca9fb",
+    ".neurolint-backups\\src\\lib\\highlighter.tsx.1795868822142.152ca9fb",
+    ".neurolint-backups\\src\\lib\\highlighter.tsx.1795868822171.152ca9fb",
+    ".neurolint-backups\\src\\lib\\highlighter.tsx.1795868822189.152ca9fb",
+    ".neurolint-backups\\src\\lib\\highlighter.tsx.1795868822210.152ca9fb",
+    ".neurolint-backups\\src\\lib\\highlighter.tsx.1795868822217.152ca9fb",
+    ".neurolint-backups\\src\\lib\\highlighter.tsx.1795868822226.152ca9fb"
+  ],
+  "executionTime": 129.93119999999908
+}

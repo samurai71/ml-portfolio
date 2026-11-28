@@ -12,7 +12,9 @@
     "neurolint:fix": "neurolint fix . --all-layers --verbose",
     "neurolint:fix:dry": "neurolint fix . --all-layers --dry-run --verbose",
     "neurolint:validate": "neurolint validate .",
-    "neurolint:security": "neurolint security:scan-compromise . --quick"
+    "neurolint:security": "neurolint security:scan-compromise . --quick",
+    "type-check": "tsc --noEmit",
+    "build:analyze": "ANALYZE=true next build"
   },
   "dependencies": {
     "@base-ui/react": "^1.9.0",

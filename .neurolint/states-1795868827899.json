@@ -1,0 +1,61 @@
+{
+  "timestamp": 1795868827899,
+  "file": "C:\\Users\\Mark Landeryou\\dev-projects\\personal\\ml-portfolio\\src\\components\\ui\\sheet.tsx",
+  "layers": [
+    {
+      "id": 1,
+      "name": "Configuration",
+      "success": true,
+      "changes": 0,
+      "warnings": [
+        "Single-file mode: Configuration suggestions only, no files modified"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Component Fixes",
+      "success": true,
+      "changes": 1,
+      "warnings": []
+    },
+    {
+      "id": 4,
+      "name": "Hydration Fixes",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    },
+    {
+      "id": 5,
+      "name": "Next.js Fixes",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    },
+    {
+      "id": 7,
+      "name": "Adaptive Pattern Learning",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    },
+    {
+      "id": 8,
+      "name": "Security Forensics",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    }
+  ],
+  "backups": [
+    ".neurolint-backups\\src\\components\\ui\\sheet.tsx.1795868827900.dd25a386",
+    ".neurolint-backups\\src\\components\\ui\\sheet.tsx.1795868827905.dd25a386",
+    ".neurolint-backups\\src\\components\\ui\\sheet.tsx.1795868827919.dd25a386",
+    ".neurolint-backups\\src\\components\\ui\\sheet.tsx.1795868827939.4ace91c9",
+    ".neurolint-backups\\src\\components\\ui\\sheet.tsx.1795868827955.4ace91c9",
+    ".neurolint-backups\\src\\components\\ui\\sheet.tsx.1795868827982.4ace91c9",
+    ".neurolint-backups\\src\\components\\ui\\sheet.tsx.1795868827987.4ace91c9",
+    ".neurolint-backups\\src\\components\\ui\\sheet.tsx.1795868828001.4ace91c9"
+  ],
+  "executionTime": 116.73739999999998
+}

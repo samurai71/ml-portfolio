@@ -1,0 +1,7 @@
+{
+  "originalPath": "next-env.d.ts",
+  "timestamp": 1795868813875,
+  "hash": "8195d2c6",
+  "operation": "layer-1",
+  "content": "/// <reference types=\"next\" />\n/// <reference types=\"next/image-types/global\" />\nimport \"./.next/types/routes.d.ts\";\nimport \"./.next/types/root-params.d.ts\";\n\n// NOTE: This file should not be edited\n// see https://nextjs.org/docs/app/api-reference/config/typescript for more information.\n"
+}

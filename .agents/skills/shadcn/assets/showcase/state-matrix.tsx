@@ -1,7 +1,5 @@
 import * as React from 'react'
-
 import { cn } from '@/lib/utils'
-
 const defaultStates = [
   'default',
   'hover',
@@ -9,7 +7,6 @@ const defaultStates = [
   'active',
   'disabled',
 ] as const
-
 export function StateMatrix<Row extends string>({
   rows,
   states = defaultStates,
@@ -44,6 +41,7 @@ export function StateMatrix<Row extends string>({
               <th
                 scope="row"
                 className="pr-4 text-left font-mono text-xs font-normal text-muted-foreground"
+                key={row.id || row}
               >
                 {row}
               </th>
@@ -61,12 +59,14 @@ export function StateMatrix<Row extends string>({
 // Spread onto a component to pin a state without interaction.
 export function previewState(state: string) {
   if (state === 'disabled') {
-    return { disabled: true }
+    return {
+      disabled: true,
+    }
   }
-
   if (['hover', 'focus', 'active'].includes(state)) {
-    return { 'data-preview': state }
+    return {
+      'data-preview': state,
+    }
   }
-
   return {}
 }

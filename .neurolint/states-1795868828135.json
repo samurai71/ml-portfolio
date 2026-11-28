@@ -1,0 +1,61 @@
+{
+  "timestamp": 1795868828135,
+  "file": "C:\\Users\\Mark Landeryou\\dev-projects\\personal\\ml-portfolio\\src\\components\\ui\\switch.tsx",
+  "layers": [
+    {
+      "id": 1,
+      "name": "Configuration",
+      "success": true,
+      "changes": 0,
+      "warnings": [
+        "Single-file mode: Configuration suggestions only, no files modified"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Component Fixes",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    },
+    {
+      "id": 4,
+      "name": "Hydration Fixes",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    },
+    {
+      "id": 5,
+      "name": "Next.js Fixes",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    },
+    {
+      "id": 7,
+      "name": "Adaptive Pattern Learning",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    },
+    {
+      "id": 8,
+      "name": "Security Forensics",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    }
+  ],
+  "backups": [
+    ".neurolint-backups\\src\\components\\ui\\switch.tsx.1795868828136.744fda3d",
+    ".neurolint-backups\\src\\components\\ui\\switch.tsx.1795868828141.744fda3d",
+    ".neurolint-backups\\src\\components\\ui\\switch.tsx.1795868828153.744fda3d",
+    ".neurolint-backups\\src\\components\\ui\\switch.tsx.1795868828164.744fda3d",
+    ".neurolint-backups\\src\\components\\ui\\switch.tsx.1795868828173.744fda3d",
+    ".neurolint-backups\\src\\components\\ui\\switch.tsx.1795868828190.744fda3d",
+    ".neurolint-backups\\src\\components\\ui\\switch.tsx.1795868828199.744fda3d",
+    ".neurolint-backups\\src\\components\\ui\\switch.tsx.1795868828217.744fda3d"
+  ],
+  "executionTime": 97.98389999999927
+}

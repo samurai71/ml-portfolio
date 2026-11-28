@@ -1,0 +1,7 @@
+{
+  "originalPath": "next.config.ts",
+  "timestamp": 1795868814090,
+  "hash": "1b714e1e",
+  "operation": "layer-3",
+  "content": "import type { NextConfig } from 'next'\n\nconst nextConfig: NextConfig = {\n  /* config options here */\n  cacheComponents: true,\n  partialPrefetching: true,\n  reactCompiler: true,\n  turbopack: {\n    rules: {\n      '*.css': {\n        loaders: ['@tailwindcss/turbopack'],\n        as: '*.css',\n      },\n    },\n  },\n}\n\nexport default nextConfig\n"
+}

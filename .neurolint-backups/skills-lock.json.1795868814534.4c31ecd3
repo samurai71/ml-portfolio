@@ -1,0 +1,7 @@
+{
+  "originalPath": "skills-lock.json",
+  "timestamp": 1795868814534,
+  "hash": "4c31ecd3",
+  "operation": "layer-7",
+  "content": "{\n  \"version\": 2,\n  \"skills\": {\n    \"migrate-radix-to-base\": {\n      \"source\": \"shadcn-ui/ui\",\n      \"commit\": \"45bbf9ba23c9c0f63d38887947e5fb06f59c7da3\",\n      \"sourceType\": \"github\",\n      \"skillPath\": \"skills/migrate-radix-to-base/SKILL.md\",\n      \"computedHash\": \"7644de21e9aa533904def58c30f809ae6574c3cabc6396ab8b03dee751e8ffbe\"\n    },\n    \"shadcn\": {\n      \"source\": \"shadcn-ui/ui\",\n      \"commit\": \"45bbf9ba23c9c0f63d38887947e5fb06f59c7da3\",\n      \"sourceType\": \"github\",\n      \"skillPath\": \"skills/shadcn/SKILL.md\",\n      \"computedHash\": \"388962d16c7a4f13aaeee0d8f128e50a87df8553d42ef7988c39c0e1c74a40e8\"\n    }\n  }\n}\n"
+}

@@ -177,13 +177,13 @@ const variants = ["default", "secondary", "outline", "ghost", "destructive", "li
 The columns are default, hover, focus, active and disabled. Add `loading` with Spinner + `disabled` for Button, and `invalid` (`aria-invalid`) for fields:
 
 ```tsx
-<StateMatrix
-  rows={["input"] as const}
-  states={["default", "hover", "focus", "disabled", "invalid"]}
+;<StateMatrix
+  rows={['input'] as const}
+  states={['default', 'hover', 'focus', 'disabled', 'invalid']}
   render={(_, state) => (
     <Input
       placeholder="you@company.com"
-      aria-invalid={state === "invalid" || undefined}
+      aria-invalid={state === 'invalid' || undefined}
       {...previewState(state)}
     />
   )}
@@ -216,7 +216,7 @@ Show these next to the component they stress:
 Pick the two to four DESIGN.md rules that are easiest to break and render each as a pair (Primer, Orbit, Carbon):
 
 ```tsx
-<div className="grid gap-4 md:grid-cols-2">
+;<div className="grid gap-4 md:grid-cols-2">
   <Example title="Do">
     <Button>Get started</Button>
     <Button variant="outline">Contact sales</Button>

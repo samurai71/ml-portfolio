@@ -1,0 +1,61 @@
+{
+  "timestamp": 1795868825367,
+  "file": "C:\\Users\\Mark Landeryou\\dev-projects\\personal\\ml-portfolio\\src\\components\\ui\\hover-card.tsx",
+  "layers": [
+    {
+      "id": 1,
+      "name": "Configuration",
+      "success": true,
+      "changes": 0,
+      "warnings": [
+        "Single-file mode: Configuration suggestions only, no files modified"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Component Fixes",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    },
+    {
+      "id": 4,
+      "name": "Hydration Fixes",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    },
+    {
+      "id": 5,
+      "name": "Next.js Fixes",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    },
+    {
+      "id": 7,
+      "name": "Adaptive Pattern Learning",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    },
+    {
+      "id": 8,
+      "name": "Security Forensics",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    }
+  ],
+  "backups": [
+    ".neurolint-backups\\src\\components\\ui\\hover-card.tsx.1795868825368.02687a72",
+    ".neurolint-backups\\src\\components\\ui\\hover-card.tsx.1795868825372.02687a72",
+    ".neurolint-backups\\src\\components\\ui\\hover-card.tsx.1795868825384.02687a72",
+    ".neurolint-backups\\src\\components\\ui\\hover-card.tsx.1795868825394.02687a72",
+    ".neurolint-backups\\src\\components\\ui\\hover-card.tsx.1795868825404.02687a72",
+    ".neurolint-backups\\src\\components\\ui\\hover-card.tsx.1795868825415.02687a72",
+    ".neurolint-backups\\src\\components\\ui\\hover-card.tsx.1795868825419.02687a72",
+    ".neurolint-backups\\src\\components\\ui\\hover-card.tsx.1795868825432.02687a72"
+  ],
+  "executionTime": 69.91209999999955
+}

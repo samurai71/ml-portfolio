@@ -1,0 +1,61 @@
+{
+  "timestamp": 1795868823509,
+  "file": "C:\\Users\\Mark Landeryou\\dev-projects\\personal\\ml-portfolio\\src\\components\\ui\\carousel.tsx",
+  "layers": [
+    {
+      "id": 1,
+      "name": "Configuration",
+      "success": true,
+      "changes": 0,
+      "warnings": [
+        "Single-file mode: Configuration suggestions only, no files modified"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Component Fixes",
+      "success": true,
+      "changes": 2,
+      "warnings": []
+    },
+    {
+      "id": 4,
+      "name": "Hydration Fixes",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    },
+    {
+      "id": 5,
+      "name": "Next.js Fixes",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    },
+    {
+      "id": 7,
+      "name": "Adaptive Pattern Learning",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    },
+    {
+      "id": 8,
+      "name": "Security Forensics",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    }
+  ],
+  "backups": [
+    ".neurolint-backups\\src\\components\\ui\\carousel.tsx.1795868823509.64f2a5e9",
+    ".neurolint-backups\\src\\components\\ui\\carousel.tsx.1795868823518.64f2a5e9",
+    ".neurolint-backups\\src\\components\\ui\\carousel.tsx.1795868823546.64f2a5e9",
+    ".neurolint-backups\\src\\components\\ui\\carousel.tsx.1795868823570.f347a7cd",
+    ".neurolint-backups\\src\\components\\ui\\carousel.tsx.1795868823600.f347a7cd",
+    ".neurolint-backups\\src\\components\\ui\\carousel.tsx.1795868823625.f347a7cd",
+    ".neurolint-backups\\src\\components\\ui\\carousel.tsx.1795868823634.f347a7cd",
+    ".neurolint-backups\\src\\components\\ui\\carousel.tsx.1795868823646.f347a7cd"
+  ],
+  "executionTime": 147.8244999999988
+}

@@ -1,0 +1,61 @@
+{
+  "timestamp": 1795868828978,
+  "file": "C:\\Users\\Mark Landeryou\\dev-projects\\personal\\ml-portfolio\\.agents\\skills\\shadcn\\assets\\showcase\\state-matrix.tsx",
+  "layers": [
+    {
+      "id": 1,
+      "name": "Configuration",
+      "success": true,
+      "changes": 0,
+      "warnings": [
+        "Single-file mode: Configuration suggestions only, no files modified"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Component Fixes",
+      "success": true,
+      "changes": 1,
+      "warnings": []
+    },
+    {
+      "id": 4,
+      "name": "Hydration Fixes",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    },
+    {
+      "id": 5,
+      "name": "Next.js Fixes",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    },
+    {
+      "id": 7,
+      "name": "Adaptive Pattern Learning",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    },
+    {
+      "id": 8,
+      "name": "Security Forensics",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    }
+  ],
+  "backups": [
+    ".neurolint-backups\\.agents\\skills\\shadcn\\assets\\showcase\\state-matrix.tsx.1795868828978.9b405de6",
+    ".neurolint-backups\\.agents\\skills\\shadcn\\assets\\showcase\\state-matrix.tsx.1795868828985.9b405de6",
+    ".neurolint-backups\\.agents\\skills\\shadcn\\assets\\showcase\\state-matrix.tsx.1795868829002.9b405de6",
+    ".neurolint-backups\\.agents\\skills\\shadcn\\assets\\showcase\\state-matrix.tsx.1795868829020.153ce977",
+    ".neurolint-backups\\.agents\\skills\\shadcn\\assets\\showcase\\state-matrix.tsx.1795868829035.153ce977",
+    ".neurolint-backups\\.agents\\skills\\shadcn\\assets\\showcase\\state-matrix.tsx.1795868829089.153ce977",
+    ".neurolint-backups\\.agents\\skills\\shadcn\\assets\\showcase\\state-matrix.tsx.1795868829114.153ce977",
+    ".neurolint-backups\\.agents\\skills\\shadcn\\assets\\showcase\\state-matrix.tsx.1795868829145.153ce977"
+  ],
+  "executionTime": 199.64679999999862
+}

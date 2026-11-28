@@ -1,0 +1,61 @@
+{
+  "timestamp": 1795868824024,
+  "file": "C:\\Users\\Mark Landeryou\\dev-projects\\personal\\ml-portfolio\\src\\components\\ui\\collapsible.tsx",
+  "layers": [
+    {
+      "id": 1,
+      "name": "Configuration",
+      "success": true,
+      "changes": 0,
+      "warnings": [
+        "Single-file mode: Configuration suggestions only, no files modified"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Component Fixes",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    },
+    {
+      "id": 4,
+      "name": "Hydration Fixes",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    },
+    {
+      "id": 5,
+      "name": "Next.js Fixes",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    },
+    {
+      "id": 7,
+      "name": "Adaptive Pattern Learning",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    },
+    {
+      "id": 8,
+      "name": "Security Forensics",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    }
+  ],
+  "backups": [
+    ".neurolint-backups\\src\\components\\ui\\collapsible.tsx.1795868824024.bc00817a",
+    ".neurolint-backups\\src\\components\\ui\\collapsible.tsx.1795868824034.bc00817a",
+    ".neurolint-backups\\src\\components\\ui\\collapsible.tsx.1795868824047.bc00817a",
+    ".neurolint-backups\\src\\components\\ui\\collapsible.tsx.1795868824059.bc00817a",
+    ".neurolint-backups\\src\\components\\ui\\collapsible.tsx.1795868824073.bc00817a",
+    ".neurolint-backups\\src\\components\\ui\\collapsible.tsx.1795868824092.bc00817a",
+    ".neurolint-backups\\src\\components\\ui\\collapsible.tsx.1795868824100.bc00817a",
+    ".neurolint-backups\\src\\components\\ui\\collapsible.tsx.1795868824107.bc00817a"
+  ],
+  "executionTime": 93.13349999999991
+}

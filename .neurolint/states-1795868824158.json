@@ -1,0 +1,61 @@
+{
+  "timestamp": 1795868824158,
+  "file": "C:\\Users\\Mark Landeryou\\dev-projects\\personal\\ml-portfolio\\src\\components\\ui\\combobox.tsx",
+  "layers": [
+    {
+      "id": 1,
+      "name": "Configuration",
+      "success": true,
+      "changes": 0,
+      "warnings": [
+        "Single-file mode: Configuration suggestions only, no files modified"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Component Fixes",
+      "success": true,
+      "changes": 3,
+      "warnings": []
+    },
+    {
+      "id": 4,
+      "name": "Hydration Fixes",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    },
+    {
+      "id": 5,
+      "name": "Next.js Fixes",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    },
+    {
+      "id": 7,
+      "name": "Adaptive Pattern Learning",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    },
+    {
+      "id": 8,
+      "name": "Security Forensics",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    }
+  ],
+  "backups": [
+    ".neurolint-backups\\src\\components\\ui\\combobox.tsx.1795868824159.3cb8f47d",
+    ".neurolint-backups\\src\\components\\ui\\combobox.tsx.1795868824168.3cb8f47d",
+    ".neurolint-backups\\src\\components\\ui\\combobox.tsx.1795868824191.3cb8f47d",
+    ".neurolint-backups\\src\\components\\ui\\combobox.tsx.1795868824219.e2010481",
+    ".neurolint-backups\\src\\components\\ui\\combobox.tsx.1795868824238.e2010481",
+    ".neurolint-backups\\src\\components\\ui\\combobox.tsx.1795868824262.e2010481",
+    ".neurolint-backups\\src\\components\\ui\\combobox.tsx.1795868824268.e2010481",
+    ".neurolint-backups\\src\\components\\ui\\combobox.tsx.1795868824282.e2010481"
+  ],
+  "executionTime": 133.6921000000002
+}
