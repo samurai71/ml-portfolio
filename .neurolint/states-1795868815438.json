@@ -1,0 +1,61 @@
+{
+  "timestamp": 1795868815438,
+  "file": "C:\\Users\\Mark Landeryou\\dev-projects\\personal\\ml-portfolio\\.neurolint\\states-1795868682280.json",
+  "layers": [
+    {
+      "id": 1,
+      "name": "Configuration",
+      "success": true,
+      "changes": 0,
+      "warnings": [
+        "Single-file mode: Configuration suggestions only, no files modified"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Component Fixes",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    },
+    {
+      "id": 4,
+      "name": "Hydration Fixes",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    },
+    {
+      "id": 5,
+      "name": "Next.js Fixes",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    },
+    {
+      "id": 7,
+      "name": "Adaptive Pattern Learning",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    },
+    {
+      "id": 8,
+      "name": "Security Forensics",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    }
+  ],
+  "backups": [
+    ".neurolint-backups\\.neurolint\\states-1795868682280.json.1795868815439.0c5955cc",
+    ".neurolint-backups\\.neurolint\\states-1795868682280.json.1795868815445.0c5955cc",
+    ".neurolint-backups\\.neurolint\\states-1795868682280.json.1795868815455.0c5955cc",
+    ".neurolint-backups\\.neurolint\\states-1795868682280.json.1795868815471.0c5955cc",
+    ".neurolint-backups\\.neurolint\\states-1795868682280.json.1795868815479.0c5955cc",
+    ".neurolint-backups\\.neurolint\\states-1795868682280.json.1795868815492.0c5955cc",
+    ".neurolint-backups\\.neurolint\\states-1795868682280.json.1795868815496.0c5955cc",
+    ".neurolint-backups\\.neurolint\\states-1795868682280.json.1795868815510.0c5955cc"
+  ],
+  "executionTime": 82.85289999999986
+}

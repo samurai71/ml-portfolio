@@ -1,0 +1,7 @@
+{
+  "originalPath": ".vscode\\settings.json",
+  "timestamp": 1795868821309,
+  "hash": "6b8687b1",
+  "operation": "layer-6",
+  "content": "{\n  \"js/ts.tsdk.path\": \"node_modules\\\\typescript\\\\lib\",\n  \"editor.formatOnSave\": true,\n  \"editor.codeActionsOnSave\": {\n    \"source.fixAll.biome\": \"explicit\",\n    \"source.organizeImports.biome\": \"explicit\"\n  },\n  \"cSpell.words\": [\n    \"cmdk\",\n    \"neurolint\",\n    \"shiki\",\n    \"turbopack\"\n  ]\n}\n"
+}

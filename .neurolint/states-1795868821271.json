@@ -1,0 +1,61 @@
+{
+  "timestamp": 1795868821271,
+  "file": "C:\\Users\\Mark Landeryou\\dev-projects\\personal\\ml-portfolio\\.vscode\\settings.json",
+  "layers": [
+    {
+      "id": 1,
+      "name": "Configuration",
+      "success": true,
+      "changes": 0,
+      "warnings": [
+        "Single-file mode: Configuration suggestions only, no files modified"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Component Fixes",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    },
+    {
+      "id": 4,
+      "name": "Hydration Fixes",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    },
+    {
+      "id": 5,
+      "name": "Next.js Fixes",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    },
+    {
+      "id": 7,
+      "name": "Adaptive Pattern Learning",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    },
+    {
+      "id": 8,
+      "name": "Security Forensics",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    }
+  ],
+  "backups": [
+    ".neurolint-backups\\.vscode\\settings.json.1795868821272.6b8687b1",
+    ".neurolint-backups\\.vscode\\settings.json.1795868821276.6b8687b1",
+    ".neurolint-backups\\.vscode\\settings.json.1795868821283.6b8687b1",
+    ".neurolint-backups\\.vscode\\settings.json.1795868821292.6b8687b1",
+    ".neurolint-backups\\.vscode\\settings.json.1795868821301.6b8687b1",
+    ".neurolint-backups\\.vscode\\settings.json.1795868821309.6b8687b1",
+    ".neurolint-backups\\.vscode\\settings.json.1795868821316.6b8687b1",
+    ".neurolint-backups\\.vscode\\settings.json.1795868821323.6b8687b1"
+  ],
+  "executionTime": 54.64369999999872
+}

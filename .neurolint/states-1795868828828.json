@@ -1,0 +1,61 @@
+{
+  "timestamp": 1795868828828,
+  "file": "C:\\Users\\Mark Landeryou\\dev-projects\\personal\\ml-portfolio\\.agents\\skills\\shadcn\\assets\\showcase\\color-pair.tsx",
+  "layers": [
+    {
+      "id": 1,
+      "name": "Configuration",
+      "success": true,
+      "changes": 0,
+      "warnings": [
+        "Single-file mode: Configuration suggestions only, no files modified"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Component Fixes",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    },
+    {
+      "id": 4,
+      "name": "Hydration Fixes",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    },
+    {
+      "id": 5,
+      "name": "Next.js Fixes",
+      "success": true,
+      "changes": 1,
+      "warnings": []
+    },
+    {
+      "id": 7,
+      "name": "Adaptive Pattern Learning",
+      "success": true,
+      "changes": 1,
+      "warnings": []
+    },
+    {
+      "id": 8,
+      "name": "Security Forensics",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    }
+  ],
+  "backups": [
+    ".neurolint-backups\\.agents\\skills\\shadcn\\assets\\showcase\\color-pair.tsx.1795868828828.48b35535",
+    ".neurolint-backups\\.agents\\skills\\shadcn\\assets\\showcase\\color-pair.tsx.1795868828833.48b35535",
+    ".neurolint-backups\\.agents\\skills\\shadcn\\assets\\showcase\\color-pair.tsx.1795868828851.48b35535",
+    ".neurolint-backups\\.agents\\skills\\shadcn\\assets\\showcase\\color-pair.tsx.1795868828869.48b35535",
+    ".neurolint-backups\\.agents\\skills\\shadcn\\assets\\showcase\\color-pair.tsx.1795868828893.c79512e9",
+    ".neurolint-backups\\.agents\\skills\\shadcn\\assets\\showcase\\color-pair.tsx.1795868828922.c29feac3",
+    ".neurolint-backups\\.agents\\skills\\shadcn\\assets\\showcase\\color-pair.tsx.1795868828931.c29feac3",
+    ".neurolint-backups\\.agents\\skills\\shadcn\\assets\\showcase\\color-pair.tsx.1795868828942.c29feac3"
+  ],
+  "executionTime": 124.52409999999873
+}

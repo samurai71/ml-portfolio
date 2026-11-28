@@ -1,0 +1,61 @@
+{
+  "timestamp": 1795868814038,
+  "file": "C:\\Users\\Mark Landeryou\\dev-projects\\personal\\ml-portfolio\\next.config.ts",
+  "layers": [
+    {
+      "id": 1,
+      "name": "Configuration",
+      "success": true,
+      "changes": 0,
+      "warnings": [
+        "Single-file mode: Configuration suggestions only, no files modified"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Component Fixes",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    },
+    {
+      "id": 4,
+      "name": "Hydration Fixes",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    },
+    {
+      "id": 5,
+      "name": "Next.js Fixes",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    },
+    {
+      "id": 7,
+      "name": "Adaptive Pattern Learning",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    },
+    {
+      "id": 8,
+      "name": "Security Forensics",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    }
+  ],
+  "backups": [
+    ".neurolint-backups\\next.config.ts.1795868814039.1b714e1e",
+    ".neurolint-backups\\next.config.ts.1795868814070.1b714e1e",
+    ".neurolint-backups\\next.config.ts.1795868814090.1b714e1e",
+    ".neurolint-backups\\next.config.ts.1795868814103.1b714e1e",
+    ".neurolint-backups\\next.config.ts.1795868814113.1b714e1e",
+    ".neurolint-backups\\next.config.ts.1795868814129.1b714e1e",
+    ".neurolint-backups\\next.config.ts.1795868814137.1b714e1e",
+    ".neurolint-backups\\next.config.ts.1795868814147.1b714e1e"
+  ],
+  "executionTime": 130.10280000000012
+}

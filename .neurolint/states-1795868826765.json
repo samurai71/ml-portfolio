@@ -1,0 +1,61 @@
+{
+  "timestamp": 1795868826765,
+  "file": "C:\\Users\\Mark Landeryou\\dev-projects\\personal\\ml-portfolio\\src\\components\\ui\\native-select.tsx",
+  "layers": [
+    {
+      "id": 1,
+      "name": "Configuration",
+      "success": true,
+      "changes": 0,
+      "warnings": [
+        "Single-file mode: Configuration suggestions only, no files modified"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Component Fixes",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    },
+    {
+      "id": 4,
+      "name": "Hydration Fixes",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    },
+    {
+      "id": 5,
+      "name": "Next.js Fixes",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    },
+    {
+      "id": 7,
+      "name": "Adaptive Pattern Learning",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    },
+    {
+      "id": 8,
+      "name": "Security Forensics",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    }
+  ],
+  "backups": [
+    ".neurolint-backups\\src\\components\\ui\\native-select.tsx.1795868826766.338ea08b",
+    ".neurolint-backups\\src\\components\\ui\\native-select.tsx.1795868826774.338ea08b",
+    ".neurolint-backups\\src\\components\\ui\\native-select.tsx.1795868826787.338ea08b",
+    ".neurolint-backups\\src\\components\\ui\\native-select.tsx.1795868826799.338ea08b",
+    ".neurolint-backups\\src\\components\\ui\\native-select.tsx.1795868826809.338ea08b",
+    ".neurolint-backups\\src\\components\\ui\\native-select.tsx.1795868826834.338ea08b",
+    ".neurolint-backups\\src\\components\\ui\\native-select.tsx.1795868826839.338ea08b",
+    ".neurolint-backups\\src\\components\\ui\\native-select.tsx.1795868826852.338ea08b"
+  ],
+  "executionTime": 92.8658000000014
+}

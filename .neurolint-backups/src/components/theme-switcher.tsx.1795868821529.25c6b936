@@ -1,0 +1,7 @@
+{
+  "originalPath": "src\\components\\theme-switcher.tsx",
+  "timestamp": 1795868821529,
+  "hash": "25c6b936",
+  "operation": "layer-3",
+  "content": "'use client'\n\nimport { MoonIcon, SunIcon } from 'lucide-react'\nimport { useTheme } from 'next-themes'\nimport { useEffect, useState } from 'react'\n\nimport { Button } from '@/components/ui/button'\n\nexport function ThemeSwitcher() {\n  const { resolvedTheme, setTheme } = useTheme()\n  const [mounted, setMounted] = useState(false)\n\n  useEffect(() => {\n    setMounted(true)\n  }, [])\n\n  if (!mounted) {\n    return (\n      <Button variant=\"outline\" size=\"icon\" disabled aria-label=\"Toggle theme\">\n        <SunIcon aria-hidden=\"true\" />\n      </Button>\n    )\n  }\n\n  const isDark = resolvedTheme === 'dark'\n\n  return (\n    <Button\n      variant=\"outline\"\n      size=\"icon\"\n      onClick={() => setTheme(isDark ? 'light' : 'dark')}\n      aria-label={isDark ? 'Switch to light mode' : 'Switch to dark mode'}\n      title={isDark ? 'Switch to light mode' : 'Switch to dark mode'}\n    >\n      {isDark ? (\n        <SunIcon aria-hidden=\"true\" />\n      ) : (\n        <MoonIcon aria-hidden=\"true\" />\n      )}\n    </Button>\n  )\n}\n"
+}

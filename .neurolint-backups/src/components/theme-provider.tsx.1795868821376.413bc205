@@ -1,0 +1,7 @@
+{
+  "originalPath": "src\\components\\theme-provider.tsx",
+  "timestamp": 1795868821376,
+  "hash": "413bc205",
+  "operation": "layer-2",
+  "content": "'use client'\n\nimport { ThemeProvider as NextThemesProvider } from 'next-themes'\nimport type { ComponentProps } from 'react'\n\nexport function ThemeProvider({\n  children,\n  ...props\n}: ComponentProps<typeof NextThemesProvider>) {\n  return <NextThemesProvider {...props}>{children}</NextThemesProvider>\n}\n"
+}

@@ -4,14 +4,14 @@ import './globals.css'
 import { ThemeProvider } from '@/components/theme-provider'
 import { cn } from '@/lib/utils'
 
-const bitter = Bitter({
-  subsets: ['latin'],
-  variable: '--font-bitter',
-})
-
 const raleway = Raleway({
   subsets: ['latin'],
   variable: '--font-raleway',
+})
+
+const bitter = Bitter({
+  subsets: ['latin'],
+  variable: '--font-bitter',
 })
 
 const robotoMono = Roboto_Mono({

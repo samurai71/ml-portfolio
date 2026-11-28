@@ -1,0 +1,61 @@
+{
+  "timestamp": 1795868828464,
+  "file": "C:\\Users\\Mark Landeryou\\dev-projects\\personal\\ml-portfolio\\src\\components\\ui\\toast.tsx",
+  "layers": [
+    {
+      "id": 1,
+      "name": "Configuration",
+      "success": true,
+      "changes": 0,
+      "warnings": [
+        "Single-file mode: Configuration suggestions only, no files modified"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Component Fixes",
+      "success": true,
+      "changes": 12,
+      "warnings": []
+    },
+    {
+      "id": 4,
+      "name": "Hydration Fixes",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    },
+    {
+      "id": 5,
+      "name": "Next.js Fixes",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    },
+    {
+      "id": 7,
+      "name": "Adaptive Pattern Learning",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    },
+    {
+      "id": 8,
+      "name": "Security Forensics",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    }
+  ],
+  "backups": [
+    ".neurolint-backups\\src\\components\\ui\\toast.tsx.1795868828465.9bc301d2",
+    ".neurolint-backups\\src\\components\\ui\\toast.tsx.1795868828470.9bc301d2",
+    ".neurolint-backups\\src\\components\\ui\\toast.tsx.1795868828486.9bc301d2",
+    ".neurolint-backups\\src\\components\\ui\\toast.tsx.1795868828512.0ce49d63",
+    ".neurolint-backups\\src\\components\\ui\\toast.tsx.1795868828531.0ce49d63",
+    ".neurolint-backups\\src\\components\\ui\\toast.tsx.1795868828552.0ce49d63",
+    ".neurolint-backups\\src\\components\\ui\\toast.tsx.1795868828557.0ce49d63",
+    ".neurolint-backups\\src\\components\\ui\\toast.tsx.1795868828570.0ce49d63"
+  ],
+  "executionTime": 116.50340000000142
+}

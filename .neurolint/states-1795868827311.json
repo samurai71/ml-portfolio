@@ -1,0 +1,61 @@
+{
+  "timestamp": 1795868827311,
+  "file": "C:\\Users\\Mark Landeryou\\dev-projects\\personal\\ml-portfolio\\src\\components\\ui\\radio-group.tsx",
+  "layers": [
+    {
+      "id": 1,
+      "name": "Configuration",
+      "success": true,
+      "changes": 0,
+      "warnings": [
+        "Single-file mode: Configuration suggestions only, no files modified"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Component Fixes",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    },
+    {
+      "id": 4,
+      "name": "Hydration Fixes",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    },
+    {
+      "id": 5,
+      "name": "Next.js Fixes",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    },
+    {
+      "id": 7,
+      "name": "Adaptive Pattern Learning",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    },
+    {
+      "id": 8,
+      "name": "Security Forensics",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    }
+  ],
+  "backups": [
+    ".neurolint-backups\\src\\components\\ui\\radio-group.tsx.1795868827312.d560b3cf",
+    ".neurolint-backups\\src\\components\\ui\\radio-group.tsx.1795868827318.d560b3cf",
+    ".neurolint-backups\\src\\components\\ui\\radio-group.tsx.1795868827331.d560b3cf",
+    ".neurolint-backups\\src\\components\\ui\\radio-group.tsx.1795868827344.d560b3cf",
+    ".neurolint-backups\\src\\components\\ui\\radio-group.tsx.1795868827356.d560b3cf",
+    ".neurolint-backups\\src\\components\\ui\\radio-group.tsx.1795868827371.d560b3cf",
+    ".neurolint-backups\\src\\components\\ui\\radio-group.tsx.1795868827379.d560b3cf",
+    ".neurolint-backups\\src\\components\\ui\\radio-group.tsx.1795868827395.d560b3cf"
+  ],
+  "executionTime": 91.37830000000031
+}

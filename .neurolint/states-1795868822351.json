@@ -1,0 +1,61 @@
+{
+  "timestamp": 1795868822351,
+  "file": "C:\\Users\\Mark Landeryou\\dev-projects\\personal\\ml-portfolio\\src\\components\\ui\\accordion.tsx",
+  "layers": [
+    {
+      "id": 1,
+      "name": "Configuration",
+      "success": true,
+      "changes": 0,
+      "warnings": [
+        "Single-file mode: Configuration suggestions only, no files modified"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Component Fixes",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    },
+    {
+      "id": 4,
+      "name": "Hydration Fixes",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    },
+    {
+      "id": 5,
+      "name": "Next.js Fixes",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    },
+    {
+      "id": 7,
+      "name": "Adaptive Pattern Learning",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    },
+    {
+      "id": 8,
+      "name": "Security Forensics",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    }
+  ],
+  "backups": [
+    ".neurolint-backups\\src\\components\\ui\\accordion.tsx.1795868822352.c027d476",
+    ".neurolint-backups\\src\\components\\ui\\accordion.tsx.1795868822358.c027d476",
+    ".neurolint-backups\\src\\components\\ui\\accordion.tsx.1795868822373.c027d476",
+    ".neurolint-backups\\src\\components\\ui\\accordion.tsx.1795868822414.c027d476",
+    ".neurolint-backups\\src\\components\\ui\\accordion.tsx.1795868822449.c027d476",
+    ".neurolint-backups\\src\\components\\ui\\accordion.tsx.1795868822465.c027d476",
+    ".neurolint-backups\\src\\components\\ui\\accordion.tsx.1795868822470.c027d476",
+    ".neurolint-backups\\src\\components\\ui\\accordion.tsx.1795868822500.c027d476"
+  ],
+  "executionTime": 156.89220000000023
+}

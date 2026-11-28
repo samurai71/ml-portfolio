@@ -1,0 +1,61 @@
+{
+  "timestamp": 1795868813594,
+  "file": "C:\\Users\\Mark Landeryou\\dev-projects\\personal\\ml-portfolio\\biome.json",
+  "layers": [
+    {
+      "id": 1,
+      "name": "Configuration",
+      "success": true,
+      "changes": 0,
+      "warnings": [
+        "Single-file mode: Configuration suggestions only, no files modified"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Component Fixes",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    },
+    {
+      "id": 4,
+      "name": "Hydration Fixes",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    },
+    {
+      "id": 5,
+      "name": "Next.js Fixes",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    },
+    {
+      "id": 7,
+      "name": "Adaptive Pattern Learning",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    },
+    {
+      "id": 8,
+      "name": "Security Forensics",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    }
+  ],
+  "backups": [
+    ".neurolint-backups\\biome.json.1795868813594.2f102806",
+    ".neurolint-backups\\biome.json.1795868813625.2f102806",
+    ".neurolint-backups\\biome.json.1795868813634.2f102806",
+    ".neurolint-backups\\biome.json.1795868813656.2f102806",
+    ".neurolint-backups\\biome.json.1795868813669.2f102806",
+    ".neurolint-backups\\biome.json.1795868813680.2f102806",
+    ".neurolint-backups\\biome.json.1795868813689.2f102806",
+    ".neurolint-backups\\biome.json.1795868813703.2f102806"
+  ],
+  "executionTime": 125.00559999999996
+}

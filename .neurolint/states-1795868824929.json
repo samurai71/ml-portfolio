@@ -1,0 +1,61 @@
+{
+  "timestamp": 1795868824929,
+  "file": "C:\\Users\\Mark Landeryou\\dev-projects\\personal\\ml-portfolio\\src\\components\\ui\\dropdown-menu.tsx",
+  "layers": [
+    {
+      "id": 1,
+      "name": "Configuration",
+      "success": true,
+      "changes": 0,
+      "warnings": [
+        "Single-file mode: Configuration suggestions only, no files modified"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Component Fixes",
+      "success": true,
+      "changes": 2,
+      "warnings": []
+    },
+    {
+      "id": 4,
+      "name": "Hydration Fixes",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    },
+    {
+      "id": 5,
+      "name": "Next.js Fixes",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    },
+    {
+      "id": 7,
+      "name": "Adaptive Pattern Learning",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    },
+    {
+      "id": 8,
+      "name": "Security Forensics",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    }
+  ],
+  "backups": [
+    ".neurolint-backups\\src\\components\\ui\\dropdown-menu.tsx.1795868824930.6191a1c0",
+    ".neurolint-backups\\src\\components\\ui\\dropdown-menu.tsx.1795868824935.6191a1c0",
+    ".neurolint-backups\\src\\components\\ui\\dropdown-menu.tsx.1795868824952.6191a1c0",
+    ".neurolint-backups\\src\\components\\ui\\dropdown-menu.tsx.1795868824974.084a2a9b",
+    ".neurolint-backups\\src\\components\\ui\\dropdown-menu.tsx.1795868824997.084a2a9b",
+    ".neurolint-backups\\src\\components\\ui\\dropdown-menu.tsx.1795868825019.084a2a9b",
+    ".neurolint-backups\\src\\components\\ui\\dropdown-menu.tsx.1795868825024.084a2a9b",
+    ".neurolint-backups\\src\\components\\ui\\dropdown-menu.tsx.1795868825039.084a2a9b"
+  ],
+  "executionTime": 121.71290000000045
+}

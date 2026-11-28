@@ -1,0 +1,61 @@
+{
+  "timestamp": 1795868826327,
+  "file": "C:\\Users\\Mark Landeryou\\dev-projects\\personal\\ml-portfolio\\src\\components\\ui\\message-scroller.tsx",
+  "layers": [
+    {
+      "id": 1,
+      "name": "Configuration",
+      "success": true,
+      "changes": 0,
+      "warnings": [
+        "Single-file mode: Configuration suggestions only, no files modified"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Component Fixes",
+      "success": true,
+      "changes": 1,
+      "warnings": []
+    },
+    {
+      "id": 4,
+      "name": "Hydration Fixes",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    },
+    {
+      "id": 5,
+      "name": "Next.js Fixes",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    },
+    {
+      "id": 7,
+      "name": "Adaptive Pattern Learning",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    },
+    {
+      "id": 8,
+      "name": "Security Forensics",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    }
+  ],
+  "backups": [
+    ".neurolint-backups\\src\\components\\ui\\message-scroller.tsx.1795868826328.e8d94d64",
+    ".neurolint-backups\\src\\components\\ui\\message-scroller.tsx.1795868826334.e8d94d64",
+    ".neurolint-backups\\src\\components\\ui\\message-scroller.tsx.1795868826351.e8d94d64",
+    ".neurolint-backups\\src\\components\\ui\\message-scroller.tsx.1795868826372.b83490de",
+    ".neurolint-backups\\src\\components\\ui\\message-scroller.tsx.1795868826390.b83490de",
+    ".neurolint-backups\\src\\components\\ui\\message-scroller.tsx.1795868826408.b83490de",
+    ".neurolint-backups\\src\\components\\ui\\message-scroller.tsx.1795868826415.b83490de",
+    ".neurolint-backups\\src\\components\\ui\\message-scroller.tsx.1795868826582.b83490de"
+  ],
+  "executionTime": 265.4592999999986
+}

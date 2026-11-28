@@ -1,5 +1,6 @@
-import * as React from 'react'
+'use client'
 
+import * as React from 'react'
 import { cn } from '@/lib/utils'
 
 // Resolves any CSS color (hex, rgb, oklch, color-mix) to sRGB by painting one pixel.
@@ -7,7 +8,9 @@ import { cn } from '@/lib/utils'
 function toRgb(color: string, backdrop = '#fff') {
   const canvas = document.createElement('canvas')
   canvas.width = canvas.height = 1
-  const context = canvas.getContext('2d', { willReadFrequently: true })
+  const context = canvas.getContext('2d', {
+    willReadFrequently: true,
+  })
   if (!context) {
     return null
   }
@@ -18,11 +21,9 @@ function toRgb(color: string, backdrop = '#fff') {
   const [r, g, b] = context.getImageData(0, 0, 1, 1).data
   return [r, g, b]
 }
-
 function toHex(rgb: number[]) {
   return `#${rgb.map((value) => value.toString(16).padStart(2, '0')).join('')}`
 }
-
 function luminance([r, g, b]: number[]) {
   const [R, G, B] = [r, g, b].map((value) => {
     const channel = value / 255
@@ -32,12 +33,10 @@ function luminance([r, g, b]: number[]) {
   })
   return 0.2126 * R + 0.7152 * G + 0.0722 * B
 }
-
 function contrast(a: number[], b: number[]) {
   const [light, dark] = [luminance(a), luminance(b)].sort((x, y) => y - x)
   return (light + 0.05) / (dark + 0.05)
 }
-
 export function ColorPair({
   name,
   background,
@@ -50,10 +49,10 @@ export function ColorPair({
   className?: string
 }) {
   const ref = React.useRef<HTMLDivElement>(null)
-  const [info, setInfo] = React.useState<{ ratio: number; bg: string } | null>(
-    null,
-  )
-
+  const [info, setInfo] = React.useState<{
+    ratio: number
+    bg: string
+  } | null>(null)
   React.useEffect(() => {
     const element = ref.current
     if (!element) {
@@ -62,22 +61,31 @@ export function ColorPair({
     // Re-measure when the theme class on <html> changes.
     const measure = () => {
       const style = getComputedStyle(element)
-      const page = getComputedStyle(document.body).backgroundColor
+      const page = getComputedStyle(
+        typeof document !== 'undefined' ? document.body : null,
+      ).backgroundColor
       const bg = toRgb(style.backgroundColor, page)
       if (!bg) {
         return
       }
       const fg = toRgb(style.color, toHex(bg))
       if (fg) {
-        setInfo({ ratio: contrast(bg, fg), bg: toHex(bg) })
+        setInfo({
+          ratio: contrast(bg, fg),
+          bg: toHex(bg),
+        })
       }
     }
     measure()
     const observer = new MutationObserver(measure)
-    observer.observe(document.documentElement, { attributes: true })
+    observer.observe(
+      typeof document !== 'undefined' ? document.documentElement : null,
+      {
+        attributes: true,
+      },
+    )
     return () => observer.disconnect()
   }, [])
-
   const level = !info
     ? ''
     : info.ratio >= 7
@@ -87,7 +95,6 @@ export function ColorPair({
         : info.ratio >= 3
           ? 'AA Large'
           : 'Fail'
-
   return (
     <div
       className={cn(

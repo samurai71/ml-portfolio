@@ -1,0 +1,61 @@
+{
+  "timestamp": 1795868814585,
+  "file": "C:\\Users\\Mark Landeryou\\dev-projects\\personal\\ml-portfolio\\tsconfig.json",
+  "layers": [
+    {
+      "id": 1,
+      "name": "Configuration",
+      "success": true,
+      "changes": 0,
+      "warnings": [
+        "Single-file mode: Configuration suggestions only, no files modified"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Component Fixes",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    },
+    {
+      "id": 4,
+      "name": "Hydration Fixes",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    },
+    {
+      "id": 5,
+      "name": "Next.js Fixes",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    },
+    {
+      "id": 7,
+      "name": "Adaptive Pattern Learning",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    },
+    {
+      "id": 8,
+      "name": "Security Forensics",
+      "success": true,
+      "changes": 0,
+      "warnings": []
+    }
+  ],
+  "backups": [
+    ".neurolint-backups\\tsconfig.json.1795868814587.154ec20c",
+    ".neurolint-backups\\tsconfig.json.1795868814622.154ec20c",
+    ".neurolint-backups\\tsconfig.json.1795868814629.154ec20c",
+    ".neurolint-backups\\tsconfig.json.1795868814643.154ec20c",
+    ".neurolint-backups\\tsconfig.json.1795868814658.154ec20c",
+    ".neurolint-backups\\tsconfig.json.1795868814674.154ec20c",
+    ".neurolint-backups\\tsconfig.json.1795868814704.154ec20c",
+    ".neurolint-backups\\tsconfig.json.1795868814727.154ec20c"
+  ],
+  "executionTime": 151.8517999999999
+}
